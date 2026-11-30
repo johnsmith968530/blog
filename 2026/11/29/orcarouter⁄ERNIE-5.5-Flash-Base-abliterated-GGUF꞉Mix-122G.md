@@ -33,5 +33,10 @@ echodo borg list --short "::$SLUG1"
 
 for f1 in "$HF0/$X2"/*$Q1*/*; do echodo lms import --copy --user-repo "$X1" "$f1"; done
 
+# Unfortunately, LM Studio for my Strix Halo (Vulkan drivers) Linux box currently gives:
+#
+#   error loading model: unknown model architecture: 'ernie5_5'
+#
+
 echodo rm -rf "$HF0/$X2"
 ```
