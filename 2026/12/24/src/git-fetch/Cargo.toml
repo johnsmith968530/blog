@@ -1,0 +1,12 @@
+[package]
+name = "git-fetch"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "=4.5.40", default-features = false, features = ["std", "help", "usage", "error-context"] }
+hostname = "0.4"
+serde_json = "1"
+
+[profile.release]
+strip = true
