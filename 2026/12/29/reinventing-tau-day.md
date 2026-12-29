@@ -1,9 +1,11 @@
 ```text
 $Source: /home/x/Dropbox/2/src/blog/2026/12/29/RCS/reinventing-tau-day.md,v $
-$Date: 2026/12/29 21:04:28 $
-$Revision: 1.1 $
+$Date: 2026/12/29 21:09:21 $
+$Revision: 1.2 $
 ```
 # Reinventing Tau Day
+
+*From a discussion (https://chatgpt.com/share/6b342146-dc14-83e8-b281-ae608ea5dbc5) with ChatGPT...*
 
 Suppose an octopus wanted to celebrate Pi Day.
 
