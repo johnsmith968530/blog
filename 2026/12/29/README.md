@@ -1,7 +1,7 @@
 ```text
 $Source: /home/x/Dropbox/2/src/blog/2026/12/29/RCS/README.md,v $
-$Date: 2026/12/29 18:43:24 $
-$Revision: 1.4 $
+$Date: 2026/12/29 18:51:25 $
+$Revision: 1.5 $
 ```
 
 # 飞雪卷林 · 浪迹天涯
@@ -34,13 +34,19 @@ From the *Tai Chi Chuan Classic* (《太极拳经》):
 > 气宜鼓荡，神宜内敛。  
 > *Qì yí gǔdàng, shén yí nèiliǎn.*
 
+and
+
+> 长拳者，如长江大海，滔滔不绝也。
+> *Chángquán zhě, rú Chángjiāng dàhǎi, tāotāo bùjué yě.*
+
+
 | Original | Translation | Interpretation |
 |:---:|:---|:---|
-| 气宜鼓荡 | The qi should surge and billow. | *Flying snow sweeps through the forest,*<br>*wandering to the ends of the earth.* |
+| 气宜鼓荡 | The qi should surge and billow. | *Flying snow sweeps through the forest,* |
+| 长拳者，如长江大海，滔滔不绝也。 | Long Boxing is like a great river and the vast ocean, rolling on unceasingly. | *wandering to the ends of the earth.* |
 | 神宜内敛 | The spirit should be gathered inward. | I sit inside my warm little house,<br>sipping chrysanthemum tea. |
 
-The first half is written in the third person. The second half
-is written in the first person.
+The first half is written in the third person to indicate it describes the external movement. The second half is written in the first person, indicating it describes the internal aspects.
 
 Both describe the same movement, at the same instant.
 
