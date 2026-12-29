@@ -1,0 +1,52 @@
+```text
+$Source: /home/x/Dropbox/2/src/blog/2026/12/29/RCS/README.md,v $
+$Date: 2026/12/29 18:22:39 $
+$Revision: 1.2 $
+```
+
+# 飞雪卷林 · 浪迹天涯
+
+*Flying Snow Sweeps Through the Forest, Wandering to the Ends of the Earth*
+
+![飞雪卷林 · 浪迹天涯](./flying-snow.webp)
+
+I've been reading Jin Yong (金庸).
+
+The names of martial arts techniques in traditional Chinese martial
+arts have always struck me as wonderfully poetic. I've been
+experimenting with extending the name of a movement into a short
+poem that describes both the external and internal aspects of its
+execution.
+
+In this case, a skating movement.
+
+From the *Tai Chi Chuan Classic* (《太极拳经》):
+
+> 气宜鼓荡，神宜内敛。  
+> *Qì yí gǔdàng, shén yí nèiliǎn.*
+
+| Original | Translation | Interpretation |
+|:---:|:---|:---|
+| 气宜鼓荡 | The qi should surge and billow. | *Flying snow sweeps through the forest,*<br>*wandering to the ends of the earth.* |
+| 神宜内敛 | The spirit should be gathered inward. | I sit inside my warm little house,<br>sipping chrysanthemum tea. |
+
+The first half is written in the third person. The second half
+is written in the first person.
+
+Both describe the same movement, at the same instant.
+
+---
+
+*Flying snow sweeps through the forest,*  
+*wandering to the ends of the earth.*
+
+I sit inside my warm little house,  
+sipping chrysanthemum tea.
+
+---
+
+<!-- [Video demonstration](VIDEO_URL) -->
+
+```text
+vim: set et ff=unix ft=markdown nocp sts=2 sw=2 ts=2:
+```
