@@ -1,7 +1,7 @@
 ```text
 $Source: /home/x/Dropbox/2/src/blog/2026/12/29/RCS/README.md,v $
-$Date: 2026/12/29 18:22:39 $
-$Revision: 1.2 $
+$Date: 2026/12/29 18:29:05 $
+$Revision: 1.3 $
 ```
 
 # 飞雪卷林 · 浪迹天涯
@@ -13,7 +13,14 @@ $Revision: 1.2 $
 I've been reading Jin Yong (金庸).
 
 The names of martial arts techniques in traditional Chinese martial
-arts have always struck me as wonderfully poetic. I've been
+arts and wuxia literature have always struck me as wonderfully poetic:
+
+| Chinese | English |
+|:---:|:---|
+| 浪迹天涯 | Wandering Together to the Ends of the Earth |
+| 扫雪烹茶 | Sweeping Snow and Brewing Tea |
+
+I've been
 experimenting with extending the name of a movement into a short
 poem that describes both the external and internal aspects of its
 execution.
