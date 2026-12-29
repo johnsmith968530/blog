@@ -1,12 +1,14 @@
 ```text
 $Source: /home/x/Dropbox/2/src/blog/2026/12/29/RCS/README.md,v $
-$Date: 2026/12/29 18:29:05 $
-$Revision: 1.3 $
+$Date: 2026/12/29 18:43:24 $
+$Revision: 1.4 $
 ```
 
 # 飞雪卷林 · 浪迹天涯
 
 *Flying Snow Sweeps Through the Forest, Wandering to the Ends of the Earth*
+
+* [Listen to the MP3](https://johnsmith968530.com/git/blob/audio/mpeg/45189066fb030cce025aaedee5f5866ab78c7880)
 
 ![飞雪卷林 · 浪迹天涯](./flying-snow.webp)
 
