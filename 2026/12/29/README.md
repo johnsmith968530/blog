@@ -1,7 +1,7 @@
 ```text
 $Source: /home/x/Dropbox/2/src/blog/2026/12/29/RCS/README.md,v $
-$Date: 2026/12/29 18:51:25 $
-$Revision: 1.5 $
+$Date: 2026/12/29 18:53:56 $
+$Revision: 1.6 $
 ```
 
 # 飞雪卷林 · 浪迹天涯
@@ -36,7 +36,7 @@ From the *Tai Chi Chuan Classic* (《太极拳经》):
 
 and
 
-> 长拳者，如长江大海，滔滔不绝也。
+> 长拳者，如长江大海，滔滔不绝也。  
 > *Chángquán zhě, rú Chángjiāng dàhǎi, tāotāo bùjué yě.*
 
 
